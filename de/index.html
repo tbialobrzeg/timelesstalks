@@ -546,7 +546,22 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-showcase" data-element-id="landing-showcase" aria-label="So sieht ein Gespräch in der App aus">
+  <style>
+#vt-landing .vtl-film{padding:96px 0;background:#fdfbf7;border-top:1px solid rgba(29,26,22,.08)}
+#vt-landing .vtl-film-in{display:flex;align-items:center;justify-content:center;gap:88px}
+#vt-landing .vtl-film-phone{flex:none;width:340px;padding:10px;border-radius:52px;background:#1d1a16;box-shadow:0 30px 70px rgba(29,26,22,.24)}
+#vt-landing .vtl-film-phone video{display:block;width:100%;aspect-ratio:9/16;border-radius:42px;background:#1d1a16}
+#vt-landing .vtl-film-text{max-width:470px}
+#vt-landing .vtl-film-name{font:400 76px/1 "Instrument Serif",Georgia,serif;margin:0;color:#1d1a16}
+#vt-landing .vtl-film-line{width:120px;height:2px;margin:26px 0;background:#b3261e}
+#vt-landing .vtl-film-slogan{font:400 38px/1.2 "Instrument Serif",Georgia,serif;margin:0;color:#4a443b}
+@media(max-width:860px){#vt-landing .vtl-film{padding:64px 0}#vt-landing .vtl-film-in{flex-direction:column;gap:36px;text-align:center}#vt-landing .vtl-film-phone{width:min(300px,82vw)}#vt-landing .vtl-film-name{font-size:52px}#vt-landing .vtl-film-line{margin:18px auto}#vt-landing .vtl-film-slogan{font-size:28px}}
+</style>
+<section class="vtl-film" data-element-id="landing-film"><div class="vtl-wrap vtl-film-in">
+<div class="vtl-film-phone"><video controls playsinline preload="metadata" poster="../film/konfucjusz.jpg" aria-label="Film: Gespräch mit Konfuzius" src="../film/konfucjusz-de.mp4"></video></div>
+<div class="vtl-film-text"><h2 class="vtl-film-name" translate="no">Timeless Talks</h2><div class="vtl-film-line"></div><p class="vtl-film-slogan">Ordne deine Gedanken.<br>Englisch kommt von allein.</p></div>
+</div></section>
+<section class="vtl-showcase" data-element-id="landing-showcase" aria-label="So sieht ein Gespräch in der App aus">
     <div class="vtl-wrap">
       <figure class="vtl-app" data-component-id="landing-app-preview" data-element-id="landing-app-preview" aria-label="Gesprächsbildschirm der App Timeless Talks: Gespräch mit Sherlock Holmes über das Rätsel des verschwundenen Käses">
         <div class="vtl-app-bar" aria-hidden="true"><span class="vtl-lights"><i></i><i></i><i></i></span><span class="vtl-app-bar-title">Timeless Talks</span><span class="vtl-lights vtl-lights-ghost"><i></i><i></i><i></i></span></div>
