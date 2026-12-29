@@ -58,6 +58,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 #vt-landing :focus{outline:none}
 #vt-landing :focus-visible{outline:3px solid var(--vtl-primary);outline-offset:3px;border-radius:12px}
 #vt-landing .vtl-wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+#vt-landing .vtl-home{padding-top:6px;background:rgba(255,252,249,.94);font-size:14px}
+#vt-landing .vtl-home a{display:inline-flex;align-items:center;min-height:44px;color:var(--vtl-ink-3)}
+#vt-landing .vtl-home a:hover{color:var(--vtl-ink);text-decoration:underline;text-underline-offset:5px}
 #vt-landing .vtl-nav{position:sticky;top:0;z-index:5;background:rgba(255,252,249,.94);-webkit-backdrop-filter:saturate(1.2) blur(10px);backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--vtl-line)}
 #vt-landing .vtl-nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
 #vt-landing .vtl-brand{display:inline-flex;align-items:center;min-height:40px;font-size:14px;font-weight:700;letter-spacing:.08em;color:var(--vtl-ink-2)}
@@ -461,6 +464,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 <body>
 <!-- vt-landing:start -->
 <main id="vt-landing" data-screen-id="landing" data-state-id="landing-default" data-element-id="landing-page" lang="ms">
+  <div class="vtl-home" data-element-id="landing-home"><div class="vtl-wrap"><a href="https://bialobrzeg.pl/" data-element-id="landing-home-link" translate="no">← bialobrzeg.pl</a></div></div>
   <header class="vtl-nav" data-component-id="landing-nav" data-element-id="landing-nav">
     <div class="vtl-wrap vtl-nav-inner">
       <a class="vtl-brand" href="#vtl-start" data-element-id="landing-nav-brand" aria-label="Timeless Talks, permulaan halaman" translate="no"><span lang="en">TIMELESS TALKS</span></a>
