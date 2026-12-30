@@ -546,7 +546,37 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-showcase" data-element-id="landing-showcase" aria-label="Uygulamada bir konuşma böyle görünür">
+  <style>
+#vt-landing .vtl-film{padding:96px 0;background:#fdfbf7;border-top:1px solid rgba(29,26,22,.08)}
+#vt-landing .vtl-film-in{display:flex;align-items:center;justify-content:center;gap:88px}
+#vt-landing .vtl-film-phone{flex:none;width:340px;padding:10px;border-radius:52px;background:#1d1a16;box-shadow:0 30px 70px rgba(29,26,22,.24)}
+#vt-landing .vtl-film-phone video{display:block;width:100%;aspect-ratio:9/16;border-radius:42px;background:#1d1a16}
+#vt-landing .vtl-film-text{max-width:470px}
+#vt-landing .vtl-film-name{font:400 76px/1 "Instrument Serif",Georgia,serif;margin:0;color:#1d1a16}
+#vt-landing .vtl-film-line{width:120px;height:2px;margin:26px 0;background:#b3261e}
+#vt-landing .vtl-film-slogan{font:400 38px/1.2 "Instrument Serif",Georgia,serif;margin:0;color:#4a443b}
+@media(max-width:860px){#vt-landing .vtl-film{padding:64px 0}#vt-landing .vtl-film-in{flex-direction:column;gap:36px;text-align:center}#vt-landing .vtl-film-phone{width:min(300px,82vw)}#vt-landing .vtl-film-name{font-size:52px}#vt-landing .vtl-film-line{margin:18px auto}#vt-landing .vtl-film-slogan{font-size:28px}}
+</style>
+<style>
+#vt-landing .vtl-film.duo .vtl-film-in{gap:clamp(28px,4vw,64px)}
+#vt-landing .vtl-film.duo figure{margin:0;flex:none;width:clamp(250px,25vw,320px);text-align:center}
+#vt-landing .vtl-film.duo .vtl-film-phone{width:clamp(250px,25vw,320px)}
+#vt-landing .vtl-film.duo figcaption{margin-top:22px;font:400 26px/1.2 "Instrument Serif",Georgia,serif;color:#1d1a16}
+#vt-landing .vtl-film.duo figcaption span{display:block;text-wrap:balance;margin-top:8px;font:400 16px/1.4 "Instrument Sans",system-ui,sans-serif;color:#6b6357}
+#vt-landing .vtl-film.duo .vtl-film-text{max-width:360px;text-align:center}
+/* Nazwa marki ma ten sam krój w każdym języku: reguły [lang|=…] prototypu z !important podmieniają go w pismach z własnym krojem. */
+#vt-landing .vtl-film.duo .vtl-film-name{font-family:"Instrument Serif",Georgia,serif !important;font-weight:400 !important;letter-spacing:normal !important;white-space:nowrap;font-size:clamp(46px,5vw,64px)}
+#vt-landing .vtl-film.duo .vtl-film-line{margin:24px auto}
+#vt-landing .vtl-film.duo .vtl-film-slogan{font-size:clamp(26px,2.7vw,34px);text-wrap:balance}
+#vt-landing .vtl-film.duo .vtl-film-slogan:lang(ja){word-break:auto-phrase}
+@media(max-width:860px){#vt-landing .vtl-film.duo .vtl-film-in{gap:44px}#vt-landing .vtl-film.duo .vtl-film-phone{width:min(300px,82vw)}#vt-landing .vtl-film.duo .vtl-film-text{order:-1}#vt-landing .vtl-film.duo figure{width:min(300px,82vw)}}
+</style>
+<section class="vtl-film duo" data-element-id="landing-film"><div class="vtl-wrap vtl-film-in">
+<figure><div class="vtl-film-phone"><video controls playsinline preload="metadata" poster="../film/kleopatra.jpg" aria-label="Kleopatra ile sohbet. Lehçe konuşanlar için örnek: sohbet İngilizce, altyazılar Lehçe" src="../film/kleopatra-pl.mp4" onplay="document.querySelectorAll('.vtl-film video').forEach(v=>v!==this&&v.pause())"></video></div><figcaption>Kleopatra ile sohbet<span>Lehçe konuşanlar için örnek: sohbet İngilizce, altyazılar Lehçe</span></figcaption></figure>
+<div class="vtl-film-text"><h2 class="vtl-film-name" translate="no">Timeless Talks</h2><div class="vtl-film-line"></div><p class="vtl-film-slogan">Düşüncelerini toparla.<br>İngilizce kendiliğinden gelir.</p></div>
+<figure><div class="vtl-film-phone"><video controls playsinline preload="metadata" poster="../film/konfucjusz.jpg" aria-label="Konfüçyüs ile sohbet. Almanca konuşanlar için örnek: sohbet İngilizce, altyazılar Almanca" src="../film/konfucjusz-de.mp4" onplay="document.querySelectorAll('.vtl-film video').forEach(v=>v!==this&&v.pause())"></video></div><figcaption>Konfüçyüs ile sohbet<span>Almanca konuşanlar için örnek: sohbet İngilizce, altyazılar Almanca</span></figcaption></figure>
+</div></section>
+<section class="vtl-showcase" data-element-id="landing-showcase" aria-label="Uygulamada bir konuşma böyle görünür">
     <div class="vtl-wrap">
       <figure class="vtl-app" data-component-id="landing-app-preview" data-element-id="landing-app-preview" aria-label="Timeless Talks uygulamasının konuşma ekranı: Sherlock Holmes ile kaybolan peynir gizemi üzerine sohbet">
         <div class="vtl-app-bar" aria-hidden="true"><span class="vtl-lights"><i></i><i></i><i></i></span><span class="vtl-app-bar-title">Timeless Talks</span><span class="vtl-lights vtl-lights-ghost"><i></i><i></i><i></i></span></div>
