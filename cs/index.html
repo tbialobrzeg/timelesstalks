@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutoři: Marie Curie-Skłodowská, Leonardo da Vinci, Kleopatra, Sherlock Holmes, Mikuláš Koperník, Ada Lovelace, Konfucius, Jane Austenová, William Shakespeare, Amelia Earhartová, Robin Hood, Dorotka ze země Oz">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutoři: Marie Curie-Skłodowská, Leonardo da Vinci, Kleopatra, Sherlock Holmes, Napoleon Bonaparte, Sigmund Freud, Konfucius, Jane Austenová, William Shakespeare, Marcus Aurelius, Friedrich Nietzsche, Benjamin Franklin, Fjodor Dostojevskij">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">Mluv o tom, co tě zajímá. <em>Angličtina přijde mimochodem.</em></h1>
       <p class="vtl-lead">Vyřeš záhadu se Sherlockem Holmesem, popovídej si s Kleopatrou o moci nebo se zeptej Leonarda da Vinciho na jeho vynálezy. Rozhovor probíhá anglicky a tutor ti přitom opravuje drobné chyby a podle potřeby překládá do češtiny.</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">Tutoři</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">Dvanáct osobností, se kterými se chce mluvit</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">Třináct osobností, se kterými si budeš chtít povídat</h2>
         <p class="vtl-section-copy">Každá má svůj charakter a oblíbená témata. Ty si vybereš, s kým dnes budeš mluvit a o čem.</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>Marie Curie-Skłodowská</h3><p>Odděluje fakta od obav - ptá se, co opravdu víš, co jen předpokládáš a jak to ověřit.</p><span class="vtl-tutor-style">Vědkyně</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>Leonardo da Vinci</h3><p>Bere tvou situaci jako projekt - hledá, co se dá postavit, vyzkoušet v praxi a vylepšit.</p><span class="vtl-tutor-style">Vynálezce</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Všimne si v tvém příběhu detailu, který nesedí, a z drobných stop vyčte, co se doopravdy děje.</p><span class="vtl-tutor-style">Detektiv</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>Kleopatra</h3><p>Dívá se jako vládkyně - kdo má moc, s kým se spojit, kdy udělat tah a za jakou cenu.</p><span class="vtl-tutor-style">Vládkyně a stratég</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>Mikuláš Koperník</h3><p>Obrací úhel pohledu - ukazuje, jak věc vypadá, když v jejím středu nejsi ty.</p><span class="vtl-tutor-style">Jiný úhel pohledu</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>Ada Lovelace</h3><p>Slyší v tvém rozhodnutí dva hlasy - sen a rozum - a pomáhá je spojit, ne si vybrat.</p><span class="vtl-tutor-style">Dva hlasy</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Všimne si v tvém příběhu detailu, který nesedí, a z drobných stop vyčte, co se doopravdy děje.</p><span class="vtl-tutor-style">Detektiv</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>Napoleon Bonaparte</h3><p>Ptá se, jaký máš cíl a co máš k dispozici, a sestaví z toho plán - i po porážce.</p><span class="vtl-tutor-style">Vojevůdce</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>Sigmund Freud</h3><p>Začíná drobností, která ti uklouzla, a pomáhá odhalit, co tě doopravdy brzdí.</p><span class="vtl-tutor-style">Skryté důvody</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>Konfucius</h3><p>Ptá se, jakým člověkem tě tahle volba dělá a co dlužíš svým blízkým.</p><span class="vtl-tutor-style">Učitel charakteru</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>Jane Austenová</h3><p>S ironií i vlídností ukazuje, co lidé říkají a co si myslí - a kde si něco nalháváš.</p><span class="vtl-tutor-style">Pozorovatelka</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>William Shakespeare</h3><p>Ptá se, po čem opravdu toužíš a co cítíš - vidí v tvé situaci lásku, ambice, žárlivost i strach.</p><span class="vtl-tutor-style">Vášně</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>Amelia Earhartová</h3><p>Ptá se, kde končí tvoje mapa - pomáhá ti dobře se připravit a odvážit se do neznáma.</p><span class="vtl-tutor-style">Objevitelka</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>Robin Hood</h3><p>Dívá se optikou spravedlnosti a věrnosti - kdo tratí, kdo nad tebou má moc a kdo se postaví na tvou stranu.</p><span class="vtl-tutor-style">Zbojník a ochránce</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>Dorotka ze země Oz</h3><p>Hledá nejjednodušší krok a ukazuje, že to, co hledáš daleko, už v sobě máš.</p><span class="vtl-tutor-style">Zdravý rozum</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>Marcus Aurelius</h3><p>Odděluje to, co můžeš ovlivnit, od toho, co ovlivnit nemůžeš, a pomáhá zachovat klid před důležitým dnem.</p><span class="vtl-tutor-style">Císař a filozof</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>Friedrich Nietzsche</h3><p>Ptá se, co opravdu miluješ a co děláš jen proto, že to od tebe čekají ostatní.</p><span class="vtl-tutor-style">Vlastní cesta</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>Benjamin Franklin</h3><p>Ptá se, co ti měl ten výdaj doopravdy přinést, a hledá malou změnu, se kterou začneš ještě dnes.</p><span class="vtl-tutor-style">Praktik</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>Fjodor Dostojevskij</h3><p>Naslouchá, když ztratíš někoho blízkého, a neutěšuje za každou cenu. Požádá tě o jednu vzpomínku.</p><span class="vtl-tutor-style">Důvěrník</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">Verze</p>
           <h2 class="vtl-h2" id="vtl-versions-title">Tví tutoři už čekají</h2>

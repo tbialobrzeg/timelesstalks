@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Gia sư: Marie Curie, Leonardo da Vinci, Cleopatra, Sherlock Holmes, Nicolaus Copernicus, Ada Lovelace, Khổng Tử, Jane Austen, William Shakespeare, Amelia Earhart, Robin Hood, Dorothy xứ Oz">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Gia sư: Marie Curie, Leonardo da Vinci, Cleopatra, Sherlock Holmes, Napoléon Bonaparte, Sigmund Freud, Khổng Tử, Jane Austen, William Shakespeare, Marcus Aurelius, Friedrich Nietzsche, Benjamin Franklin, Fyodor Dostoyevsky">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">Hãy trò chuyện về điều bạn quan tâm. <em>Tiếng Anh sẽ đến một cách tự nhiên.</em></h1>
       <p class="vtl-lead">Giải một bí ẩn cùng Sherlock Holmes, trò chuyện với Cleopatra về quyền lực hoặc hỏi Leonardo da Vinci về các phát minh của ông. Cuộc trò chuyện diễn ra bằng tiếng Anh, và trong lúc đó gia sư sửa những lỗi nhỏ cho bạn, khi cần thì dịch sang tiếng Việt.</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">Gia sư</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">Mười hai nhân vật khiến bạn muốn trò chuyện</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">Mười ba nhân vật khiến bạn muốn trò chuyện</h2>
         <p class="vtl-section-copy">Mỗi người có tính cách và chủ đề yêu thích riêng. Bạn chọn hôm nay nói chuyện với ai và về điều gì.</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>Marie Curie</h3><p>Tách sự thật khỏi nỗi lo - hỏi bạn thực sự biết gì, điều gì chỉ là giả định, và làm sao kiểm chứng.</p><span class="vtl-tutor-style">Nhà nghiên cứu</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>Leonardo da Vinci</h3><p>Xem chuyện của bạn như một dự án - tìm điều có thể xây dựng, thử nghiệm thực tế và cải tiến.</p><span class="vtl-tutor-style">Nhà phát minh</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Nhận ra chi tiết không khớp trong câu chuyện của bạn và từ manh mối nhỏ đọc ra điều thực sự đang xảy ra.</p><span class="vtl-tutor-style">Thám tử</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>Cleopatra</h3><p>Nhìn như một nữ hoàng - ai nắm quyền, nên liên minh với ai, khi nào hành động và với cái giá nào.</p><span class="vtl-tutor-style">Nữ hoàng mưu lược</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>Nicolaus Copernicus</h3><p>Đảo ngược góc nhìn - cho bạn thấy mọi việc ra sao khi bạn không ở trung tâm.</p><span class="vtl-tutor-style">Góc nhìn mới</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>Ada Lovelace</h3><p>Nghe thấy hai tiếng nói trong quyết định của bạn - ước mơ và lý trí - và giúp bạn kết hợp cả hai thay vì chọn một.</p><span class="vtl-tutor-style">Hai tiếng nói</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Nhận ra chi tiết không khớp trong câu chuyện của bạn và từ manh mối nhỏ đọc ra điều thực sự đang xảy ra.</p><span class="vtl-tutor-style">Thám tử</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>Napoléon Bonaparte</h3><p>Hỏi mục tiêu của bạn là gì và bạn đang có gì trong tay, rồi biến chúng thành kế hoạch - kể cả sau một thất bại.</p><span class="vtl-tutor-style">Nhà chỉ huy</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>Sigmund Freud</h3><p>Bắt đầu từ một điều nhỏ bạn lỡ nói ra và giúp bạn khám phá điều gì thực sự đang kìm giữ mình.</p><span class="vtl-tutor-style">Lý do ẩn giấu</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>Khổng Tử</h3><p>Hỏi lựa chọn này khiến bạn trở thành người như thế nào và bạn có bổn phận gì với những người thân yêu.</p><span class="vtl-tutor-style">Người thầy nhân cách</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>Jane Austen</h3><p>Bằng sự mỉa mai và ấm áp, chỉ ra điều người ta nói và điều họ thực sự nghĩ - và chỗ bạn đang tự lừa dối mình.</p><span class="vtl-tutor-style">Người quan sát</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>William Shakespeare</h3><p>Hỏi bạn thật sự muốn gì, cảm thấy gì - thấy tình yêu, tham vọng, ghen tuông và sợ hãi trong chuyện của bạn.</p><span class="vtl-tutor-style">Đam mê</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>Amelia Earhart</h3><p>Hỏi tấm bản đồ của bạn kết thúc ở đâu - giúp bạn chuẩn bị kỹ và dám bước vào điều chưa biết.</p><span class="vtl-tutor-style">Nhà thám hiểm</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>Robin Hood</h3><p>Nhìn qua công lý và lòng trung thành - ai chịu thiệt, ai có quyền với bạn, ai đứng về phía bạn.</p><span class="vtl-tutor-style">Hiệp đạo</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>Dorothy xứ Oz</h3><p>Tìm bước đi đơn giản nhất và cho bạn thấy điều bạn tìm kiếm nơi xa vốn đã có trong bạn.</p><span class="vtl-tutor-style">Lẽ thường</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>Marcus Aurelius</h3><p>Tách điều bạn có thể kiểm soát khỏi điều không thể, và giúp bạn giữ bình tĩnh trước một ngày quan trọng.</p><span class="vtl-tutor-style">Hoàng đế triết gia</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>Friedrich Nietzsche</h3><p>Hỏi điều gì bạn thực sự yêu và điều gì bạn làm chỉ vì người khác mong đợi.</p><span class="vtl-tutor-style">Con đường riêng</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>Benjamin Franklin</h3><p>Hỏi bạn thực sự mong khoản chi đó đem lại điều gì, rồi tìm một thay đổi nhỏ bạn có thể bắt đầu ngay hôm nay.</p><span class="vtl-tutor-style">Người thực tế</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>Fyodor Dostoyevsky</h3><p>Lắng nghe khi bạn mất đi người thân yêu và không gượng ép an ủi. Chỉ xin bạn kể một kỷ niệm.</p><span class="vtl-tutor-style">Người tri kỷ</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">Phiên bản</p>
           <h2 class="vtl-h2" id="vtl-versions-title">Các gia sư của bạn đang đợi</h2>

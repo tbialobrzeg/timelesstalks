@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutoren: Marie Curie, Leonardo da Vinci, Kleopatra, Sherlock Holmes, Nikolaus Kopernikus, Ada Lovelace, Konfuzius, Jane Austen, William Shakespeare, Amelia Earhart, Robin Hood, Dorothy aus Oz">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutoren: Marie Curie, Leonardo da Vinci, Kleopatra, Sherlock Holmes, Napoleon Bonaparte, Sigmund Freud, Konfuzius, Jane Austen, William Shakespeare, Mark Aurel, Friedrich Nietzsche, Benjamin Franklin, Fjodor Dostojewski">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">Sprich über das, was dich interessiert. <em>Englisch lernst du ganz nebenbei.</em></h1>
       <p class="vtl-lead">Löse ein Rätsel mit Sherlock Holmes, sprich mit Kleopatra über Macht oder frag Leonardo da Vinci nach seinen Erfindungen. Das Gespräch läuft auf Englisch, und nebenbei korrigiert dich dein Tutor bei kleinen Fehlern und übersetzt bei Bedarf ins Deutsche.</p>
@@ -600,26 +600,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">Tutoren</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">Zwölf Persönlichkeiten, mit denen man gern spricht</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">Dreizehn Persönlichkeiten, mit denen man gern spricht</h2>
         <p class="vtl-section-copy">Jede hat ihren eigenen Charakter und ihre Lieblingsthemen. Du wählst, mit wem du heute sprichst - und worüber.</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>Marie Curie</h3><p>Trennt Fakten von Ängsten - fragt, was du wirklich weißt, was du nur annimmst und wie du es überprüfen kannst.</p><span class="vtl-tutor-style">Forscherin</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>Leonardo da Vinci</h3><p>Betrachtet dein Anliegen wie ein Projekt - sucht, was sich bauen, in der Praxis testen und verbessern lässt.</p><span class="vtl-tutor-style">Erfinder</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Findet in deiner Geschichte das Detail, das nicht passt, und liest aus kleinen Spuren, was wirklich los ist.</p><span class="vtl-tutor-style">Detektiv</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>Kleopatra</h3><p>Schaut mit den Augen einer Herrscherin auf deine Lage - wer die Macht hat, mit wem du dich verbünden solltest, wann du handeln solltest und zu welchem Preis.</p><span class="vtl-tutor-style">Herrscherin und Strategin</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>Nikolaus Kopernikus</h3><p>Dreht deinen Blickwinkel um - zeigt, wie die Sache aussieht, wenn nicht du im Mittelpunkt stehst.</p><span class="vtl-tutor-style">Neuer Blickwinkel</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>Ada Lovelace</h3><p>Hört in deiner Entscheidung zwei Stimmen - Traum und Vernunft - und hilft dir, sie zu verbinden, statt zu wählen.</p><span class="vtl-tutor-style">Zwei Stimmen</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Findet in deiner Geschichte das Detail, das nicht passt, und liest aus kleinen Spuren, was wirklich los ist.</p><span class="vtl-tutor-style">Detektiv</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>Napoleon Bonaparte</h3><p>Fragt, welches Ziel du hast und was dir zur Verfügung steht, und macht daraus einen Plan - auch nach einer Niederlage.</p><span class="vtl-tutor-style">Feldherr</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>Sigmund Freud</h3><p>Beginnt mit einer Kleinigkeit, die dir herausgerutscht ist, und hilft dir zu entdecken, was dich wirklich zurückhält.</p><span class="vtl-tutor-style">Verborgene Gründe</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>Konfuzius</h3><p>Fragt, was für ein Mensch du durch diese Wahl wirst und was du deinen Nächsten schuldest.</p><span class="vtl-tutor-style">Lehrer der Tugend</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>Jane Austen</h3><p>Zeigt mit Ironie und Wärme, was Menschen sagen und was sie denken - und wo du dir selbst etwas vormachst.</p><span class="vtl-tutor-style">Beobachterin</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>William Shakespeare</h3><p>Fragt, was du wirklich willst und fühlst - sieht in deiner Lage Liebe, Ehrgeiz, Eifersucht und Angst.</p><span class="vtl-tutor-style">Leidenschaften</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>Amelia Earhart</h3><p>Fragt, wo deine Landkarte endet - hilft dir, dich gut vorzubereiten und dich ins Unbekannte zu wagen.</p><span class="vtl-tutor-style">Entdeckerin</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>Robin Hood</h3><p>Achtet auf Gerechtigkeit und Treue - wer verliert, wer Macht über dich hat und wer zu dir hält.</p><span class="vtl-tutor-style">Geächteter Beschützer</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>Dorothy aus Oz</h3><p>Sucht den einfachsten Schritt und zeigt, dass du schon in dir hast, was du in der Ferne suchst.</p><span class="vtl-tutor-style">Gesunder Menschenverstand</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>Mark Aurel</h3><p>Trennt, was du beeinflussen kannst, von dem, was du nicht beeinflussen kannst, und hilft dir, vor einem wichtigen Tag ruhig zu bleiben.</p><span class="vtl-tutor-style">Philosophenkaiser</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>Friedrich Nietzsche</h3><p>Fragt, was du wirklich liebst und was du nur tust, weil andere es von dir erwarten.</p><span class="vtl-tutor-style">Der eigene Weg</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>Benjamin Franklin</h3><p>Fragt, was dir diese Ausgabe eigentlich bringen sollte, und sucht nach einer kleinen Veränderung, mit der du heute anfangen kannst.</p><span class="vtl-tutor-style">Praktiker</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>Fjodor Dostojewski</h3><p>Hört zu, wenn du einen nahestehenden Menschen verlierst, und tröstet nicht um jeden Preis. Bittet dich um eine Erinnerung.</p><span class="vtl-tutor-style">Vertrauter</span></li>
       </ul>
     </div>
   </section>
@@ -680,7 +687,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">Versionen</p>
           <h2 class="vtl-h2" id="vtl-versions-title">Deine Tutoren warten schon</h2>

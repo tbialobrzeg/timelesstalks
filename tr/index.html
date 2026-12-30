@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Eğitmenler: Marie Curie, Leonardo da Vinci, Kleopatra, Sherlock Holmes, Nikolas Kopernik, Ada Lovelace, Konfüçyüs, Jane Austen, William Shakespeare, Amelia Earhart, Robin Hood, Oz Diyarı&#x27;ndan Dorothy">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Eğitmenler: Marie Curie, Leonardo da Vinci, Kleopatra, Sherlock Holmes, Napolyon Bonapart, Sigmund Freud, Konfüçyüs, Jane Austen, William Shakespeare, Marcus Aurelius, Friedrich Nietzsche, Benjamin Franklin, Fyodor Dostoyevski">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">Seni ilgilendiren konuları konuş. <em>İngilizce kendiliğinden gelir.</em></h1>
       <p class="vtl-lead">Sherlock Holmes ile bir gizemi çöz, Kleopatra ile güç üzerine sohbet et ya da Leonardo da Vinci’ye icatlarını sor. Konuşma İngilizce geçer; eğitmenin bu sırada küçük hataları düzeltir ve gerektiğinde Türkçeye çevirir.</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">Eğitmenler</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">Konuşmaktan keyif alacağın on iki karakter</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">Konuşmaktan keyif alacağın on üç karakter</h2>
         <p class="vtl-section-copy">Her birinin kendi karakteri ve sevdiği konular var. Bugün kiminle ve ne hakkında konuşacağını sen seçersin.</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>Marie Curie</h3><p>Gerçekleri korkulardan ayırır - neyi bildiğini, neyi sadece varsaydığını ve bunu nasıl kontrol edeceğini sorar.</p><span class="vtl-tutor-style">Araştırmacı</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>Leonardo da Vinci</h3><p>Durumuna bir proje gibi bakar - neyin inşa edilebileceğini, pratikte denenebileceğini ve geliştirilebileceğini arar.</p><span class="vtl-tutor-style">Mucit</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Hikâyendeki uymayan ayrıntıyı fark eder ve küçük ipuçlarından gerçekte neler olduğunu okur.</p><span class="vtl-tutor-style">Dedektif</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>Kleopatra</h3><p>Bir hükümdar gibi bakar - güç kimde, kiminle ittifak kurmalı, ne zaman ve hangi bedelle hamle yapmalı.</p><span class="vtl-tutor-style">Hükümdar ve stratejist</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>Nikolas Kopernik</h3><p>Bakış açını tersine çevirir - merkezde sen olmadığında her şeyin nasıl göründüğünü gösterir.</p><span class="vtl-tutor-style">Yeni bir bakış</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>Ada Lovelace</h3><p>Kararında iki ses duyar - hayal ve akıl - ve seçmek yerine onları birleştirmene yardım eder.</p><span class="vtl-tutor-style">İki ses</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Hikâyendeki uymayan ayrıntıyı fark eder ve küçük ipuçlarından gerçekte neler olduğunu okur.</p><span class="vtl-tutor-style">Dedektif</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>Napolyon Bonapart</h3><p>Hedefinin ne olduğunu ve elinde neler bulunduğunu sorar, bunlardan bir plan çıkarır - bir yenilgiden sonra bile.</p><span class="vtl-tutor-style">Komutan</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>Sigmund Freud</h3><p>Ağzından kaçan küçük bir ayrıntıdan başlar ve seni gerçekte neyin durdurduğunu keşfetmene yardım eder.</p><span class="vtl-tutor-style">Gizli nedenler</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>Konfüçyüs</h3><p>Bu seçimin seni nasıl bir insan yaptığını ve yakınlarına ne borçlu olduğunu sorar.</p><span class="vtl-tutor-style">Karakter öğretmeni</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>Jane Austen</h3><p>İroni ve sıcaklıkla insanların ne söylediğini ve ne düşündüğünü - ve kendini nerede kandırdığını gösterir.</p><span class="vtl-tutor-style">Gözlemci</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>William Shakespeare</h3><p>Gerçekten ne istediğini ve ne hissettiğini sorar - durumunda aşkı, hırsı, kıskançlığı ve korkuyu görür.</p><span class="vtl-tutor-style">Tutkular</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>Amelia Earhart</h3><p>Haritanın nerede bittiğini sorar - iyi hazırlanmana ve bilinmeyene cesaret etmene yardım eder.</p><span class="vtl-tutor-style">Kâşif</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>Robin Hood</h3><p>Adalet ve sadakat gözüyle bakar - kim kaybediyor, kimin senin üzerinde gücü var, kim yanında duruyor.</p><span class="vtl-tutor-style">Kanun dışı koruyucu</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>Oz Diyarı'ndan Dorothy</h3><p>En basit adımı arar ve uzaklarda aradığın şeyin zaten içinde olduğunu gösterir.</p><span class="vtl-tutor-style">Sağduyu</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>Marcus Aurelius</h3><p>Kontrol edebildiklerini edemediklerinden ayırır ve önemli bir günden önce sakin kalmana yardım eder.</p><span class="vtl-tutor-style">Filozof imparator</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>Friedrich Nietzsche</h3><p>Neyi gerçekten sevdiğini, neyi yalnızca başkaları senden beklediği için yaptığını sorar.</p><span class="vtl-tutor-style">Kendi yolun</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>Benjamin Franklin</h3><p>Bu harcamanın sana aslında ne katması gerektiğini sorar ve bugün başlayabileceğin küçük bir değişiklik arar.</p><span class="vtl-tutor-style">Pratik düşünür</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>Fyodor Dostoyevski</h3><p>Bir yakınını kaybettiğinde dinler, zorla teselli etmez. Senden tek bir anı ister.</p><span class="vtl-tutor-style">Sırdaş</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">Sürümler</p>
           <h2 class="vtl-h2" id="vtl-versions-title">Eğitmenlerin seni bekliyor</h2>

@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutori: Marie Skłodowska-Curie, Leonardo da Vinci, Kleopatra, Sherlock Holmes, Nikola Kopernik, Ada Lovelace, Konfucije, Jane Austen, William Shakespeare, Amelia Earhart, Robin Hood, Dorothy iz Oza">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutori: Marie Skłodowska-Curie, Leonardo da Vinci, Kleopatra, Sherlock Holmes, Napoleon Bonaparte, Sigmund Freud, Konfucije, Jane Austen, William Shakespeare, Marko Aurelije, Friedrich Nietzsche, Benjamin Franklin, Fjodor Dostojevski">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">Razgovaraj o onome što te zanima. <em>Engleski dolazi usput.</em></h1>
       <p class="vtl-lead">Riješi zagonetku sa Sherlockom Holmesom, razgovaraj s Kleopatrom o moći ili pitaj Leonarda da Vincija za njegove izume. Razgovor teče na engleskom, a tutor ti usput ispravlja sitne pogreške i po potrebi prevodi na hrvatski.</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">Tutori</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">Dvanaest ličnosti s kojima se rado razgovara</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">Trinaest ličnosti s kojima se rado razgovara</h2>
         <p class="vtl-section-copy">Svaka ima svoj karakter i omiljene teme. Ti biraš s kim ćeš danas razgovarati i o čemu.</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>Marie Skłodowska-Curie</h3><p>Odvaja činjenice od strahova - pita što zaista znaš, što samo pretpostavljaš i kako to provjeriti.</p><span class="vtl-tutor-style">Istraživačica</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>Leonardo da Vinci</h3><p>Tvoju situaciju gleda kao projekt - traži što se može izgraditi, isprobati u praksi i poboljšati.</p><span class="vtl-tutor-style">Izumitelj</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>U tvojoj priči uočava detalj koji se ne uklapa i iz sitnih tragova čita što se zapravo događa.</p><span class="vtl-tutor-style">Detektiv</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>Kleopatra</h3><p>Gleda kao vladarica - tko ima moć, s kim se udružiti, kada povući potez i po koju cijenu.</p><span class="vtl-tutor-style">Vladarica i strateginja</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>Nikola Kopernik</h3><p>Okreće tvoje gledište - pokazuje kako stvari izgledaju kad ti nisi u središtu.</p><span class="vtl-tutor-style">Nova perspektiva</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>Ada Lovelace</h3><p>U tvojoj odluci čuje dva glasa - san i razum - i pomaže ti da ih spojiš umjesto da biraš.</p><span class="vtl-tutor-style">Dva glasa</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>U tvojoj priči uočava detalj koji se ne uklapa i iz sitnih tragova čita što se zapravo događa.</p><span class="vtl-tutor-style">Detektiv</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>Napoleon Bonaparte</h3><p>Pita koji ti je cilj i čime raspolažeš te od toga slaže plan - i nakon poraza.</p><span class="vtl-tutor-style">Vojskovođa</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>Sigmund Freud</h3><p>Počinje od sitnice koja ti je izletjela i pomaže ti otkriti što te zaista koči.</p><span class="vtl-tutor-style">Skriveni razlozi</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>Konfucije</h3><p>Pita kakvim te čovjekom čini taj izbor i što duguješ svojim bližnjima.</p><span class="vtl-tutor-style">Učitelj karaktera</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>Jane Austen</h3><p>S ironijom i toplinom pokazuje što ljudi govore, a što misle - i gdje zavaravaš sebe.</p><span class="vtl-tutor-style">Promatračica</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>William Shakespeare</h3><p>Pita što uistinu želiš i osjećaš - u tvojoj situaciji vidi ljubav, ambiciju, ljubomoru i strah.</p><span class="vtl-tutor-style">Strasti</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>Amelia Earhart</h3><p>Pita gdje završava tvoja karta - pomaže ti da se dobro pripremiš i odvažiš na nepoznato.</p><span class="vtl-tutor-style">Pustolovka</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>Robin Hood</h3><p>Gleda kroz prizmu pravde i odanosti - tko gubi, tko ima moć nad tobom i tko će stati na tvoju stranu.</p><span class="vtl-tutor-style">Odmetnik i zaštitnik</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>Dorothy iz Oza</h3><p>Traži najjednostavniji korak i pokazuje da u sebi već imaš ono što tražiš daleko.</p><span class="vtl-tutor-style">Zdrav razum</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>Marko Aurelije</h3><p>Odvaja ono na što možeš utjecati od onoga na što ne možeš i pomaže ti sačuvati mir prije važnog dana.</p><span class="vtl-tutor-style">Car filozof</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>Friedrich Nietzsche</h3><p>Pita što zaista voliš, a što radiš samo zato što drugi to od tebe očekuju.</p><span class="vtl-tutor-style">Vlastiti put</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>Benjamin Franklin</h3><p>Pita što ti je taj trošak zapravo trebao donijeti i traži malu promjenu s kojom možeš početi već danas.</p><span class="vtl-tutor-style">Praktičar</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>Fjodor Dostojevski</h3><p>Sluša kad izgubiš nekoga bliskog i ne tješi te na silu. Zamoli te za jednu uspomenu.</p><span class="vtl-tutor-style">Povjerljiv sugovornik</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">Verzije</p>
           <h2 class="vtl-h2" id="vtl-versions-title">Tvoji tutori već čekaju</h2>

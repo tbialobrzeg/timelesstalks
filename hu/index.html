@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tanárok: Marie Curie, Leonardo da Vinci, Kleopátra, Sherlock Holmes, Kopernikusz Miklós, Ada Lovelace, Konfuciusz, Jane Austen, William Shakespeare, Amelia Earhart, Robin Hood, Dorothy Óz országából">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tanárok: Marie Curie, Leonardo da Vinci, Kleopátra, Sherlock Holmes, Bonaparte Napóleon, Sigmund Freud, Konfuciusz, Jane Austen, William Shakespeare, Marcus Aurelius, Friedrich Nietzsche, Benjamin Franklin, Fjodor Dosztojevszkij">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">Beszélgess arról, ami érdekel. <em>Az angol majd jön magától.</em></h1>
       <p class="vtl-lead">Fejts meg egy rejtélyt Sherlock Holmesszal, beszélgess Kleopátrával a hatalomról, vagy kérdezd Leonardo da Vincit a találmányairól. A beszélgetés angolul zajlik, közben a tanárod kijavítja az apró hibákat, és szükség esetén magyarra fordít.</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">Tanárok</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">Tizenkét személyiség, akikkel öröm beszélgetni</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">Tizenhárom személyiség, akikkel öröm beszélgetni</h2>
         <p class="vtl-section-copy">Mindegyiknek megvan a maga jelleme és kedvenc témái. Te döntöd el, kivel beszélgetsz ma, és miről.</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>Marie Curie</h3><p>Elválasztja a tényeket a félelmektől - megkérdezi, mit tudsz valóban, mit csak feltételezel, és hogyan ellenőrizd.</p><span class="vtl-tutor-style">Kutató</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>Leonardo da Vinci</h3><p>Projektként kezeli a helyzetedet - azt keresi, mit lehet megépíteni, a gyakorlatban kipróbálni és javítani.</p><span class="vtl-tutor-style">Feltaláló</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Észreveszi a történetedben azt a részletet, ami nem illik bele, és apró nyomokból kiolvassa, mi történik valójában.</p><span class="vtl-tutor-style">Detektív</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>Kleopátra</h3><p>Uralkodóként néz a dolgokra - kié a hatalom, kivel szövetkezz, mikor lépj, és milyen áron.</p><span class="vtl-tutor-style">Uralkodó és stratéga</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>Kopernikusz Miklós</h3><p>Megfordítja a nézőpontodat - megmutatja, milyen a helyzet, ha nem te vagy a középpontban.</p><span class="vtl-tutor-style">Új nézőpont</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>Ada Lovelace</h3><p>Két hangot hall a döntésedben - az álmot és az észt -, és segít összekapcsolni őket választás helyett.</p><span class="vtl-tutor-style">Két hang</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Észreveszi a történetedben azt a részletet, ami nem illik bele, és apró nyomokból kiolvassa, mi történik valójában.</p><span class="vtl-tutor-style">Detektív</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>Bonaparte Napóleon</h3><p>Megkérdezi, mi a célod, és miből gazdálkodhatsz, majd tervet készít belőle - vereség után is.</p><span class="vtl-tutor-style">Hadvezér</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>Sigmund Freud</h3><p>Egy apró elszólásoddal kezdi, és segít felfedezni, mi tart vissza valójában.</p><span class="vtl-tutor-style">Rejtett okok</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>Konfuciusz</h3><p>Azt kérdezi, milyen emberré tesz ez a választás, és mivel tartozol a hozzád közel állóknak.</p><span class="vtl-tutor-style">A jellem tanítója</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>Jane Austen</h3><p>Iróniával és melegséggel mutatja meg, mit mondanak és mit gondolnak az emberek - és hol áltatod magad.</p><span class="vtl-tutor-style">Megfigyelő</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>William Shakespeare</h3><p>Azt kérdezi, mire vágysz igazán, és mit érzel - szerelmet, ambíciót, féltékenységet és félelmet lát a helyzetedben.</p><span class="vtl-tutor-style">Szenvedélyek</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>Amelia Earhart</h3><p>Azt kérdezi, hol ér véget a térképed - segít jól felkészülni, és nekivágni az ismeretlennek.</p><span class="vtl-tutor-style">Felfedező</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>Robin Hood</h3><p>Az igazságosság és a hűség szemével néz - ki veszít, kinek van hatalma feletted, és ki áll melletted.</p><span class="vtl-tutor-style">Betyár és védelmező</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>Dorothy Óz országából</h3><p>A legegyszerűbb lépést keresi, és megmutatja, hogy már benned van, amit messze keresel.</p><span class="vtl-tutor-style">Józan ész</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>Marcus Aurelius</h3><p>Különválasztja azt, amire van hatásod, attól, amire nincs, és segít megőrizni a nyugalmadat egy fontos nap előtt.</p><span class="vtl-tutor-style">Filozófus császár</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>Friedrich Nietzsche</h3><p>Azt kérdezi, mit szeretsz igazán, és mit teszel csak azért, mert mások elvárják tőled.</p><span class="vtl-tutor-style">A saját út</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>Benjamin Franklin</h3><p>Azt kérdezi, mit kellett volna valójában adnia neked ennek a kiadásnak, és keres egy apró változtatást, amelyet még ma elkezdhetsz.</p><span class="vtl-tutor-style">Gyakorlatias elme</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>Fjodor Dosztojevszkij</h3><p>Meghallgat, amikor elveszítesz valakit, aki közel állt hozzád, és nem vigasztal erőltetetten. Egyetlen emléket kér.</p><span class="vtl-tutor-style">Bizalmas társ</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">Verziók</p>
           <h2 class="vtl-h2" id="vtl-versions-title">A tanáraid már várnak</h2>

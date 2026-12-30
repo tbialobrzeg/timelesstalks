@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutorit: Marie Curie, Leonardo da Vinci, Kleopatra, Sherlock Holmes, Nikolaus Kopernikus, Ada Lovelace, Kungfutse, Jane Austen, William Shakespeare, Amelia Earhart, Robin Hood, Dorothy Ozin maasta">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutorit: Marie Curie, Leonardo da Vinci, Kleopatra, Sherlock Holmes, Napoleon Bonaparte, Sigmund Freud, Kungfutse, Jane Austen, William Shakespeare, Marcus Aurelius, Friedrich Nietzsche, Benjamin Franklin, Fjodor Dostojevski">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">Puhu siitä, mikä sinua kiinnostaa. <em>Englanti tulee siinä sivussa.</em></h1>
       <p class="vtl-lead">Ratkaise arvoitus Sherlock Holmesin kanssa, puhu vallasta Kleopatran kanssa tai kysy Leonardo da Vinciltä hänen keksinnöistään. Keskustelu käydään englanniksi, ja samalla tutorisi korjaa pienet virheet ja kääntää tarvittaessa suomeksi.</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">Tutorit</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">Kaksitoista hahmoa, joiden kanssa on mukava puhua</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">Kolmetoista hahmoa, joiden kanssa on mukava puhua</h2>
         <p class="vtl-section-copy">Jokaisella on oma luonteensa ja lempiaiheensa. Valitset itse, kenen kanssa puhut tänään ja mistä.</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>Marie Curie</h3><p>Erottaa tosiasiat peloista - kysyy, mitä tiedät, mitä vain oletat ja miten sen voi tarkistaa.</p><span class="vtl-tutor-style">Tutkija</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>Leonardo da Vinci</h3><p>Kohtelee tilannettasi projektina - etsii, mitä voi rakentaa, kokeilla käytännössä ja parantaa.</p><span class="vtl-tutor-style">Keksijä</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Huomaa tarinastasi yksityiskohdan, joka ei sovi kuvaan, ja päättelee pienistä vihjeistä, mitä oikeasti tapahtuu.</p><span class="vtl-tutor-style">Etsivä</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>Kleopatra</h3><p>Katsoo asioita hallitsijana - kenellä on valta, kenen kanssa liittoutua, milloin toimia ja millä hinnalla.</p><span class="vtl-tutor-style">Hallitsija ja strategi</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>Nikolaus Kopernikus</h3><p>Kääntää näkökulmasi ympäri - näyttää, miltä asiat näyttävät, kun et itse ole keskipisteessä.</p><span class="vtl-tutor-style">Uusi näkökulma</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>Ada Lovelace</h3><p>Kuulee päätöksessäsi kaksi ääntä - unelman ja järjen - ja auttaa yhdistämään ne valitsemisen sijaan.</p><span class="vtl-tutor-style">Kaksi ääntä</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Huomaa tarinastasi yksityiskohdan, joka ei sovi kuvaan, ja päättelee pienistä vihjeistä, mitä oikeasti tapahtuu.</p><span class="vtl-tutor-style">Etsivä</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>Napoleon Bonaparte</h3><p>Kysyy, mikä on tavoitteesi ja mitä sinulla on käytössäsi, ja tekee siitä suunnitelman - myös tappion jälkeen.</p><span class="vtl-tutor-style">Sotapäällikkö</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>Sigmund Freud</h3><p>Aloittaa pikkuseikasta, joka sinulta lipsahti, ja auttaa huomaamaan, mikä sinua todella pidättelee.</p><span class="vtl-tutor-style">Piilevät syyt</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>Kungfutse</h3><p>Kysyy, millaisen ihmisen tämä valinta tekee sinusta ja mitä olet velkaa läheisillesi.</p><span class="vtl-tutor-style">Luonteen opettaja</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>Jane Austen</h3><p>Näyttää ironisesti ja lämpimästi, mitä ihmiset sanovat ja mitä he ajattelevat - ja missä petät itseäsi.</p><span class="vtl-tutor-style">Tarkkailija</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>William Shakespeare</h3><p>Kysyy, mitä todella haluat ja tunnet - näkee tilanteessasi rakkautta, kunnianhimoa, mustasukkaisuutta ja pelkoa.</p><span class="vtl-tutor-style">Intohimot</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>Amelia Earhart</h3><p>Kysyy, missä karttasi loppuu - auttaa valmistautumaan hyvin ja uskaltamaan kohti tuntematonta.</p><span class="vtl-tutor-style">Löytöretkeilijä</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>Robin Hood</h3><p>Katsoo oikeudenmukaisuuden ja uskollisuuden kautta - kuka häviää, kenellä on valtaa sinuun ja kuka on puolellasi.</p><span class="vtl-tutor-style">Lainsuojaton puolustaja</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>Dorothy Ozin maasta</h3><p>Etsii yksinkertaisimman askeleen ja näyttää, että sinussa on jo se, mitä etsit kaukaa.</p><span class="vtl-tutor-style">Terve järki</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>Marcus Aurelius</h3><p>Erottaa sen, mihin voit vaikuttaa, siitä, mihin et voi, ja auttaa pysymään rauhallisena tärkeän päivän alla.</p><span class="vtl-tutor-style">Filosofikeisari</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>Friedrich Nietzsche</h3><p>Kysyy, mitä todella rakastat ja mitä teet vain siksi, että muut odottavat sitä sinulta.</p><span class="vtl-tutor-style">Oma tie</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>Benjamin Franklin</h3><p>Kysyy, mitä tuon menoerän piti oikeasti antaa sinulle, ja etsii pienen muutoksen, jonka voit aloittaa tänään.</p><span class="vtl-tutor-style">Käytännön ajattelija</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>Fjodor Dostojevski</h3><p>Kuuntelee, kun menetät läheisen, eikä lohduta väkisin. Pyytää yhtä muistoa.</p><span class="vtl-tutor-style">Uskottu</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">Versiot</p>
           <h2 class="vtl-h2" id="vtl-versions-title">Tutorisi odottavat jo</h2>

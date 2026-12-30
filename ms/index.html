@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutor: Marie Curie, Leonardo da Vinci, Cleopatra, Sherlock Holmes, Nicolaus Copernicus, Ada Lovelace, Konfusius, Jane Austen, William Shakespeare, Amelia Earhart, Robin Hood, Dorothy dari Oz">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutor: Marie Curie, Leonardo da Vinci, Cleopatra, Sherlock Holmes, Napoleon Bonaparte, Sigmund Freud, Konfusius, Jane Austen, William Shakespeare, Marcus Aurelius, Friedrich Nietzsche, Benjamin Franklin, Fyodor Dostoevsky">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">Berbual tentang perkara yang menarik minat anda. <em>Bahasa Inggeris datang dengan sendirinya.</em></h1>
       <p class="vtl-lead">Leraikan misteri bersama Sherlock Holmes, berbual tentang kuasa dengan Cleopatra atau tanya Leonardo da Vinci tentang ciptaannya. Perbualan berlangsung dalam bahasa Inggeris, dan sambil berbual tutor anda membetulkan kesilapan kecil serta menterjemah ke bahasa Melayu apabila perlu.</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">Tutor</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">Dua belas tokoh yang seronok diajak berbual</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">Tiga belas tokoh yang seronok diajak berbual</h2>
         <p class="vtl-section-copy">Setiap seorang mempunyai watak dan topik kegemaran tersendiri. Anda yang memilih dengan siapa anda berbual hari ini, dan tentang apa.</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>Marie Curie</h3><p>Memisahkan fakta daripada kebimbangan - bertanya apa yang anda tahu, apa yang anda andaikan dan cara menyemaknya.</p><span class="vtl-tutor-style">Penyelidik</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>Leonardo da Vinci</h3><p>Melihat situasi anda seperti projek - mencari apa yang boleh dibina, diuji secara praktikal dan diperbaik.</p><span class="vtl-tutor-style">Pencipta</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Mengesan butiran dalam cerita anda yang tidak kena, dan membaca petunjuk kecil untuk tahu apa yang sebenarnya berlaku.</p><span class="vtl-tutor-style">Detektif</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>Cleopatra</h3><p>Melihat seperti pemerintah - siapa yang berkuasa, dengan siapa bersekutu, bila bertindak dan pada harga apa.</p><span class="vtl-tutor-style">Pemerintah dan ahli strategi</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>Nicolaus Copernicus</h3><p>Membalikkan sudut pandang anda - menunjukkan bagaimana keadaan kelihatan apabila anda bukan lagi pusatnya.</p><span class="vtl-tutor-style">Perspektif baharu</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>Ada Lovelace</h3><p>Mendengar dua suara dalam keputusan anda - impian dan akal - dan membantu menyatukannya, bukan memilih.</p><span class="vtl-tutor-style">Dua suara</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Mengesan butiran dalam cerita anda yang tidak kena, dan membaca petunjuk kecil untuk tahu apa yang sebenarnya berlaku.</p><span class="vtl-tutor-style">Detektif</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>Napoleon Bonaparte</h3><p>Bertanya apa matlamat anda dan apa yang anda ada, lalu menyusunnya menjadi rancangan - walaupun selepas kekalahan.</p><span class="vtl-tutor-style">Panglima</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>Sigmund Freud</h3><p>Bermula dengan perkara kecil yang anda terlepas cakap dan membantu anda mengetahui apa yang sebenarnya menghalang anda.</p><span class="vtl-tutor-style">Sebab tersembunyi</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>Konfusius</h3><p>Bertanya insan yang bagaimana pilihan ini menjadikan anda dan apa tanggungjawab anda kepada orang tersayang.</p><span class="vtl-tutor-style">Guru akhlak</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>Jane Austen</h3><p>Dengan ironi dan kemesraan, menunjukkan apa yang orang kata dan apa yang mereka fikir - dan di mana anda menipu diri sendiri.</p><span class="vtl-tutor-style">Pemerhati</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>William Shakespeare</h3><p>Bertanya apa yang benar-benar anda mahu dan rasa - melihat cinta, cita-cita, cemburu dan takut dalam situasi anda.</p><span class="vtl-tutor-style">Gelora jiwa</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>Amelia Earhart</h3><p>Bertanya di mana peta anda berakhir - membantu anda bersedia dengan baik dan berani menghadapi yang tidak diketahui.</p><span class="vtl-tutor-style">Penjelajah</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>Robin Hood</h3><p>Melihat dari sudut keadilan dan kesetiaan - siapa yang rugi, siapa berkuasa ke atas anda, siapa menyokong anda.</p><span class="vtl-tutor-style">Penyamun budiman</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>Dorothy dari Oz</h3><p>Mencari langkah paling mudah dan menunjukkan bahawa apa yang anda cari jauh-jauh sudah ada dalam diri anda.</p><span class="vtl-tutor-style">Akal waras</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>Marcus Aurelius</h3><p>Memisahkan perkara yang boleh anda kawal daripada yang tidak boleh, dan membantu anda kekal tenang sebelum hari penting.</p><span class="vtl-tutor-style">Maharaja ahli falsafah</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>Friedrich Nietzsche</h3><p>Bertanya apa yang benar-benar anda cintai dan apa yang anda lakukan hanya kerana orang lain mengharapkannya.</p><span class="vtl-tutor-style">Jalan anda sendiri</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>Benjamin Franklin</h3><p>Bertanya apa yang sebenarnya anda harapkan daripada perbelanjaan itu dan mencari perubahan kecil yang boleh dimulakan hari ini.</p><span class="vtl-tutor-style">Pemikir praktikal</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>Fyodor Dostoevsky</h3><p>Mendengar apabila anda kehilangan orang tersayang dan tidak memaksa anda menerima pujukan. Meminta anda berkongsi satu kenangan.</p><span class="vtl-tutor-style">Teman meluah rasa</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">Versi</p>
           <h2 class="vtl-h2" id="vtl-versions-title">Tutor anda sudah menunggu</h2>

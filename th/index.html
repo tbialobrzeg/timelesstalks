@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="ติวเตอร์: มารี กูรี, เลโอนาร์โด ดา วินชี, คลีโอพัตรา, เชอร์ล็อก โฮมส์, นิโคเลาส์ โคเปอร์นิคัส, เอดา เลิฟเลซ, ขงจื๊อ, เจน ออสเตน, วิลเลียม เชกสเปียร์, อมีเลีย แอร์ฮาร์ต, โรบิน ฮู้ด, โดโรธีแห่งออซ">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="ติวเตอร์: มารี กูรี, เลโอนาร์โด ดา วินชี, คลีโอพัตรา, เชอร์ล็อก โฮมส์, นโปเลียน โบนาปาร์ต, ซิกมุนด์ ฟรอยด์, ขงจื๊อ, เจน ออสเตน, วิลเลียม เชกสเปียร์, มาร์คัส ออเรลิอัส, ฟรีดริช นีทเชอ, เบนจามิน แฟรงคลิน, ฟีโอดอร์ ดอสโตเยฟสกี">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">คุยเรื่องที่คุณสนใจ <em>ภาษาอังกฤษจะตามมาเอง</em></h1>
       <p class="vtl-lead">ไขปริศนากับเชอร์ล็อก โฮมส์ คุยเรื่องอำนาจกับคลีโอพัตรา หรือถามเลโอนาร์โด ดา วินชีเกี่ยวกับสิ่งประดิษฐ์ของเขา บทสนทนาเป็นภาษาอังกฤษ และระหว่างนั้นติวเตอร์จะช่วยแก้ข้อผิดพลาดเล็ก ๆ น้อย ๆ พร้อมแปลเป็นภาษาไทยเมื่อคุณต้องการ</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">ติวเตอร์</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">สิบสองตัวละครที่ชวนให้อยากคุยด้วย</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">สิบสามตัวละครที่ชวนให้อยากคุยด้วย</h2>
         <p class="vtl-section-copy">แต่ละคนมีนิสัยและหัวข้อโปรดของตัวเอง คุณเลือกเองว่าวันนี้จะคุยกับใคร และคุยเรื่องอะไร</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>มารี กูรี</h3><p>แยกข้อเท็จจริงออกจากความกังวล - ถามว่าคุณรู้อะไรจริง ๆ อะไรที่แค่คาดเดา และจะตรวจสอบได้อย่างไร</p><span class="vtl-tutor-style">นักวิจัย</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>เลโอนาร์โด ดา วินชี</h3><p>มองเรื่องของคุณเหมือนโครงการ - หาสิ่งที่สร้างได้ ทดลองจริงได้ และปรับปรุงได้</p><span class="vtl-tutor-style">นักประดิษฐ์</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>เชอร์ล็อก โฮมส์</h3><p>จับรายละเอียดที่ไม่เข้ากันในเรื่องของคุณ และอ่านจากร่องรอยเล็ก ๆ ว่าเกิดอะไรขึ้นจริง ๆ</p><span class="vtl-tutor-style">นักสืบ</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>คลีโอพัตรา</h3><p>มองแบบผู้ปกครอง - ใครมีอำนาจ ควรร่วมมือกับใคร ควรเดินหมากเมื่อไร และต้องแลกด้วยอะไร</p><span class="vtl-tutor-style">ราชินีนักวางแผน</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>นิโคเลาส์ โคเปอร์นิคัส</h3><p>พลิกมุมมองของคุณ - ให้เห็นว่าเรื่องนี้เป็นอย่างไรเมื่อคุณไม่ได้เป็นศูนย์กลาง</p><span class="vtl-tutor-style">มุมมองใหม่</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>เอดา เลิฟเลซ</h3><p>ได้ยินสองเสียงในการตัดสินใจของคุณ - ความฝันและเหตุผล - และช่วยให้คุณผสานทั้งสองเข้าด้วยกัน แทนที่จะเลือกเพียงทางเดียว</p><span class="vtl-tutor-style">สองเสียง</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>เชอร์ล็อก โฮมส์</h3><p>จับรายละเอียดที่ไม่เข้ากันในเรื่องของคุณ และอ่านจากร่องรอยเล็ก ๆ ว่าเกิดอะไรขึ้นจริง ๆ</p><span class="vtl-tutor-style">นักสืบ</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>นโปเลียน โบนาปาร์ต</h3><p>ถามว่าเป้าหมายของคุณคืออะไรและคุณมีอะไรอยู่ในมือ แล้วนำมาวางเป็นแผน แม้หลังจากพ่ายแพ้</p><span class="vtl-tutor-style">ผู้บัญชาการ</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>ซิกมุนด์ ฟรอยด์</h3><p>เริ่มจากเรื่องเล็ก ๆ ที่คุณเผลอพูดออกมา และช่วยให้คุณค้นพบว่าอะไรที่ฉุดรั้งคุณไว้จริง ๆ</p><span class="vtl-tutor-style">เหตุผลที่ซ่อนอยู่</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>ขงจื๊อ</h3><p>ถามว่าการเลือกนี้ทำให้คุณเป็นคนแบบไหน และคุณมีหน้าที่อะไรต่อคนใกล้ชิด</p><span class="vtl-tutor-style">ครูผู้สอนคุณธรรม</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>เจน ออสเตน</h3><p>ใช้ทั้งการเสียดสีและความเอ็นดู ชี้ให้เห็นว่าผู้คนพูดอย่างไรและคิดอย่างไร - และคุณกำลังหลอกตัวเองตรงไหน</p><span class="vtl-tutor-style">ผู้สังเกตการณ์</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>วิลเลียม เชกสเปียร์</h3><p>ถามว่าคุณต้องการและรู้สึกอะไรจริง ๆ - มองเห็นความรัก ความทะเยอทะยาน ความหึงหวง และความกลัวในเรื่องของคุณ</p><span class="vtl-tutor-style">ความปรารถนา</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>อมีเลีย แอร์ฮาร์ต</h3><p>ถามว่าแผนที่ของคุณสิ้นสุดที่ไหน - ช่วยให้เตรียมตัวให้ดีและกล้าเผชิญสิ่งที่ไม่รู้</p><span class="vtl-tutor-style">นักสำรวจ</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>โรบิน ฮู้ด</h3><p>มองผ่านความยุติธรรมและความภักดี - ใครเสียเปรียบ ใครมีอำนาจเหนือคุณ ใครอยู่ข้างคุณ</p><span class="vtl-tutor-style">จอมโจรผู้พิทักษ์</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>โดโรธีแห่งออซ</h3><p>หาก้าวที่ง่ายที่สุด และให้เห็นว่าสิ่งที่คุณตามหาแสนไกลนั้นมีอยู่ในตัวคุณแล้ว</p><span class="vtl-tutor-style">สามัญสำนึก</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>มาร์คัส ออเรลิอัส</h3><p>แยกสิ่งที่คุณควบคุมได้ออกจากสิ่งที่ควบคุมไม่ได้ และช่วยให้คุณสงบใจก่อนวันสำคัญ</p><span class="vtl-tutor-style">จักรพรรดินักปรัชญา</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>ฟรีดริช นีทเชอ</h3><p>ถามว่าอะไรคือสิ่งที่คุณรักจริง ๆ และอะไรที่คุณทำเพียงเพราะคนอื่นคาดหวัง</p><span class="vtl-tutor-style">เส้นทางของตัวเอง</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>เบนจามิน แฟรงคลิน</h3><p>ถามว่าจริง ๆ แล้วคุณอยากได้อะไรจากรายจ่ายนั้น และหาการเปลี่ยนแปลงเล็ก ๆ ที่เริ่มได้ตั้งแต่วันนี้</p><span class="vtl-tutor-style">นักปฏิบัติ</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>ฟีโอดอร์ ดอสโตเยฟสกี</h3><p>รับฟังเมื่อคุณสูญเสียคนใกล้ชิด โดยไม่ฝืนปลอบใจ และขอให้คุณเล่าความทรงจำหนึ่งเรื่อง</p><span class="vtl-tutor-style">เพื่อนผู้รับฟัง</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">เวอร์ชัน</p>
           <h2 class="vtl-h2" id="vtl-versions-title">ติวเตอร์ของคุณรออยู่แล้ว</h2>

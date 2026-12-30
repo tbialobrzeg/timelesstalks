@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Δάσκαλοι: Μαρί Κιουρί, Λεονάρντο ντα Βίντσι, Κλεοπάτρα, Σέρλοκ Χολμς, Νικόλαος Κοπέρνικος, Άντα Λάβλεϊς, Κομφούκιος, Τζέιν Όστεν, Ουίλιαμ Σαίξπηρ, Αμέλια Έρχαρτ, Ρομπέν των Δασών, Ντόροθι από το Οζ">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Δάσκαλοι: Μαρί Κιουρί, Λεονάρντο ντα Βίντσι, Κλεοπάτρα, Σέρλοκ Χολμς, Ναπολέων Βοναπάρτης, Σίγκμουντ Φρόιντ, Κομφούκιος, Τζέιν Όστεν, Ουίλιαμ Σαίξπηρ, Μάρκος Αυρήλιος, Φρίντριχ Νίτσε, Βενιαμίν Φραγκλίνος, Φιόντορ Ντοστογιέφσκι">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">Μίλα για ό,τι σε ενδιαφέρει. <em>Τα αγγλικά θα έρθουν στην πορεία.</em></h1>
       <p class="vtl-lead">Λύσε ένα αίνιγμα με τον Σέρλοκ Χολμς, μίλα για την εξουσία με την Κλεοπάτρα ή ρώτα τον Λεονάρντο ντα Βίντσι για τις εφευρέσεις του. Η συζήτηση γίνεται στα αγγλικά και ο δάσκαλός σου, στην πορεία, διορθώνει τα μικρά λάθη και, όταν χρειάζεται, μεταφράζει στα ελληνικά.</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">Δάσκαλοι</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">Δώδεκα προσωπικότητες που θες να μιλήσεις μαζί τους</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">Δεκατρείς προσωπικότητες που θες να μιλήσεις μαζί τους</h2>
         <p class="vtl-section-copy">Η καθεμιά έχει τον δικό της χαρακτήρα και τα αγαπημένα της θέματα. Εσύ διαλέγεις με ποια θα μιλήσεις σήμερα και για τι.</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>Μαρί Κιουρί</h3><p>Χωρίζει τα γεγονότα από τους φόβους - ρωτά τι ξέρεις, τι απλώς υποθέτεις και πώς να το ελέγξεις.</p><span class="vtl-tutor-style">Ερευνήτρια</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>Λεονάρντο ντα Βίντσι</h3><p>Βλέπει την κατάστασή σου σαν έργο - ψάχνει τι μπορεί να χτιστεί, να δοκιμαστεί στην πράξη και να βελτιωθεί.</p><span class="vtl-tutor-style">Εφευρέτης</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Σέρλοκ Χολμς</h3><p>Εντοπίζει στην ιστορία σου τη λεπτομέρεια που δεν ταιριάζει και από μικρά στοιχεία διαβάζει τι πραγματικά συμβαίνει.</p><span class="vtl-tutor-style">Ντετέκτιβ</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>Κλεοπάτρα</h3><p>Βλέπει τα πράγματα σαν βασίλισσα - ποιος έχει την εξουσία, με ποιον να συμμαχήσεις, πότε να κινηθείς και με τι κόστος.</p><span class="vtl-tutor-style">Βασίλισσα και στρατηγός</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>Νικόλαος Κοπέρνικος</h3><p>Αναποδογυρίζει την οπτική σου - δείχνει πώς φαίνονται τα πράγματα όταν δεν είσαι εσύ στο κέντρο.</p><span class="vtl-tutor-style">Νέα οπτική</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>Άντα Λάβλεϊς</h3><p>Ακούει δύο φωνές στην απόφασή σου - το όνειρο και τη λογική - και σε βοηθά να τις ενώσεις, όχι να διαλέξεις.</p><span class="vtl-tutor-style">Δύο φωνές</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Σέρλοκ Χολμς</h3><p>Εντοπίζει στην ιστορία σου τη λεπτομέρεια που δεν ταιριάζει και από μικρά στοιχεία διαβάζει τι πραγματικά συμβαίνει.</p><span class="vtl-tutor-style">Ντετέκτιβ</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>Ναπολέων Βοναπάρτης</h3><p>Ρωτά ποιος είναι ο στόχος σου και τι έχεις στη διάθεσή σου, και τα κάνει σχέδιο - ακόμα και μετά από μια ήττα.</p><span class="vtl-tutor-style">Στρατηλάτης</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>Σίγκμουντ Φρόιντ</h3><p>Ξεκινά από μια κουβέντα που σου ξέφυγε και σε βοηθά να ανακαλύψεις τι σε κρατά πραγματικά πίσω.</p><span class="vtl-tutor-style">Κρυφοί λόγοι</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>Κομφούκιος</h3><p>Ρωτά τι άνθρωπο σε κάνει αυτή η επιλογή και τι οφείλεις στους δικούς σου.</p><span class="vtl-tutor-style">Δάσκαλος χαρακτήρα</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>Τζέιν Όστεν</h3><p>Με ειρωνεία και ζεστασιά δείχνει τι λένε οι άνθρωποι και τι σκέφτονται - και πού ξεγελάς τον εαυτό σου.</p><span class="vtl-tutor-style">Παρατηρήτρια</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>Ουίλιαμ Σαίξπηρ</h3><p>Ρωτά τι πραγματικά θέλεις και νιώθεις - βλέπει στην κατάστασή σου αγάπη, φιλοδοξία, ζήλια και φόβο.</p><span class="vtl-tutor-style">Πάθη</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>Αμέλια Έρχαρτ</h3><p>Ρωτά πού τελειώνει ο χάρτης σου - σε βοηθά να προετοιμαστείς καλά και να τολμήσεις το άγνωστο.</p><span class="vtl-tutor-style">Εξερευνήτρια</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>Ρομπέν των Δασών</h3><p>Βλέπει τα πράγματα μέσα από το πρίσμα της δικαιοσύνης και της αφοσίωσης - ποιος χάνει, ποιος σε εξουσιάζει και ποιος στέκεται στο πλευρό σου.</p><span class="vtl-tutor-style">Ευγενής παράνομος</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>Ντόροθι από το Οζ</h3><p>Ψάχνει το πιο απλό βήμα και δείχνει ότι έχεις ήδη μέσα σου αυτό που ψάχνεις κάπου μακριά.</p><span class="vtl-tutor-style">Κοινή λογική</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>Μάρκος Αυρήλιος</h3><p>Χωρίζει όσα εξαρτώνται από εσένα από όσα δεν εξαρτώνται και σε βοηθά να διατηρήσεις την ηρεμία σου πριν από μια σημαντική μέρα.</p><span class="vtl-tutor-style">Αυτοκράτορας-φιλόσοφος</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>Φρίντριχ Νίτσε</h3><p>Ρωτά τι αγαπάς πραγματικά και τι κάνεις μόνο επειδή το περιμένουν οι άλλοι από εσένα.</p><span class="vtl-tutor-style">Ο δικός σου δρόμος</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>Βενιαμίν Φραγκλίνος</h3><p>Ρωτά τι περίμενες στ’ αλήθεια να σου δώσει αυτό το έξοδο και ψάχνει μια μικρή αλλαγή που μπορείς να αρχίσεις σήμερα.</p><span class="vtl-tutor-style">Πρακτικό πνεύμα</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>Φιόντορ Ντοστογιέφσκι</h3><p>Ακούει όταν χάνεις έναν δικό σου άνθρωπο και δεν σε παρηγορεί με το ζόρι. Ζητά μία ανάμνηση.</p><span class="vtl-tutor-style">Έμπιστος</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">Εκδόσεις</p>
           <h2 class="vtl-h2" id="vtl-versions-title">Οι δάσκαλοί σου σε περιμένουν ήδη</h2>

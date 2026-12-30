@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutori: Marie Curie, Leonardo da Vinci, Cleopatra, Sherlock Holmes, Nicolaus Copernic, Ada Lovelace, Confucius, Jane Austen, William Shakespeare, Amelia Earhart, Robin Hood, Dorothy din Oz">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="Tutori: Marie Curie, Leonardo da Vinci, Cleopatra, Sherlock Holmes, Napoleon Bonaparte, Sigmund Freud, Confucius, Jane Austen, William Shakespeare, Marcus Aurelius, Friedrich Nietzsche, Benjamin Franklin, Feodor Dostoievski">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">Vorbește despre ce te pasionează. <em>Engleza vine pe parcurs.</em></h1>
       <p class="vtl-lead">Rezolvă o enigmă împreună cu Sherlock Holmes, discută cu Cleopatra despre putere sau întreabă-l pe Leonardo da Vinci despre invențiile lui. Conversația are loc în engleză, iar tutorele îți corectează pe parcurs micile greșeli și, la nevoie, traduce în română.</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">Tutori</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">Douăsprezece personaje cu care îți vine să vorbești</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">Treisprezece personaje cu care îți vine să vorbești</h2>
         <p class="vtl-section-copy">Fiecare are caracterul și subiectele lui preferate. Tu alegi cu cine vorbești azi și despre ce.</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>Marie Curie</h3><p>Separă faptele de temeri - te întreabă ce știi, ce doar presupui și cum poți verifica.</p><span class="vtl-tutor-style">Cercetătoare</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>Leonardo da Vinci</h3><p>Îți tratează situația ca pe un proiect - caută ce se poate construi, testa în practică și îmbunătăți.</p><span class="vtl-tutor-style">Inventator</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Observă în povestea ta detaliul care nu se potrivește și citește din indicii mărunte ce se întâmplă de fapt.</p><span class="vtl-tutor-style">Detectiv</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>Cleopatra</h3><p>Vede lucrurile ca o conducătoare - cine are puterea, cu cine să te aliezi, când să faci o mișcare și cu ce preț.</p><span class="vtl-tutor-style">Conducătoare și strategă</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>Nicolaus Copernic</h3><p>Îți întoarce punctul de vedere - îți arată cum se văd lucrurile când nu tu ești în centru.</p><span class="vtl-tutor-style">O nouă perspectivă</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>Ada Lovelace</h3><p>Aude două voci în decizia ta - visul și rațiunea - și te ajută să le unești, nu să alegi.</p><span class="vtl-tutor-style">Două voci</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>Sherlock Holmes</h3><p>Observă în povestea ta detaliul care nu se potrivește și citește din indicii mărunte ce se întâmplă de fapt.</p><span class="vtl-tutor-style">Detectiv</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>Napoleon Bonaparte</h3><p>Te întreabă ce scop ai și pe ce te poți baza și face din asta un plan - chiar și după o înfrângere.</p><span class="vtl-tutor-style">Comandant</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>Sigmund Freud</h3><p>Pornește de la o vorbă care ți-a scăpat și te ajută să descoperi ce te reține cu adevărat.</p><span class="vtl-tutor-style">Motive ascunse</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>Confucius</h3><p>Te întreabă ce fel de om te face această alegere și ce le datorezi celor apropiați.</p><span class="vtl-tutor-style">Formator de caracter</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>Jane Austen</h3><p>Cu ironie și căldură, arată ce spun oamenii și ce gândesc - și unde te păcălești singur.</p><span class="vtl-tutor-style">Observatoare</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>William Shakespeare</h3><p>Te întreabă ce îți dorești și ce simți cu adevărat - vede în situația ta iubire, ambiție, gelozie și teamă.</p><span class="vtl-tutor-style">Pasiuni</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>Amelia Earhart</h3><p>Te întreabă unde se termină harta ta - te ajută să te pregătești bine și să îndrăznești să înfrunți necunoscutul.</p><span class="vtl-tutor-style">Exploratoare</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>Robin Hood</h3><p>Privește prin dreptate și loialitate - cine pierde, cine are putere asupra ta, cine e de partea ta.</p><span class="vtl-tutor-style">Haiduc ocrotitor</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>Dorothy din Oz</h3><p>Caută cel mai simplu pas și îți arată că ai deja în tine ce cauți departe.</p><span class="vtl-tutor-style">Simț practic</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>Marcus Aurelius</h3><p>Separă ce depinde de tine de ce nu depinde și te ajută să-ți păstrezi calmul înaintea unei zile importante.</p><span class="vtl-tutor-style">Împărat filozof</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>Friedrich Nietzsche</h3><p>Te întreabă ce iubești cu adevărat și ce faci doar pentru că alții așteaptă asta de la tine.</p><span class="vtl-tutor-style">Propriul drum</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>Benjamin Franklin</h3><p>Te întreabă ce trebuia să-ți aducă de fapt acea cheltuială și caută o mică schimbare pe care o poți începe azi.</p><span class="vtl-tutor-style">Spirit practic</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>Feodor Dostoievski</h3><p>Te ascultă când pierzi pe cineva drag și nu te consolează cu forța. Îți cere o amintire.</p><span class="vtl-tutor-style">Confident</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">Versiuni</p>
           <h2 class="vtl-h2" id="vtl-versions-title">Tutorii tăi te așteaptă deja</h2>

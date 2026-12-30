@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="ट्यूटर: मैरी क्यूरी, लियोनार्डो दा विंची, क्लियोपेट्रा, शर्लक होम्स, निकोलस कोपरनिकस, एडा लवलेस, कन्फ़्यूशियस, जेन ऑस्टेन, विलियम शेक्सपियर, अमेलिया इयरहार्ट, रॉबिन हुड, ओज़ की डोरोथी">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="ट्यूटर: मैरी क्यूरी, लियोनार्डो दा विंची, क्लियोपेट्रा, शर्लक होम्स, नेपोलियन बोनापार्ट, सिगमंड फ़्रायड, कन्फ़्यूशियस, जेन ऑस्टेन, विलियम शेक्सपियर, मार्कस ऑरेलियस, फ़्रेडरिक नीत्शे, बेंजामिन फ़्रैंकलिन, फ़्योदोर दोस्तोयेव्स्की">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">जिस बात में आपकी रुचि हो, उसी पर बात कीजिए। <em>अंग्रेज़ी साथ-साथ आ जाएगी।</em></h1>
       <p class="vtl-lead">शर्लक होम्स के साथ कोई रहस्य सुलझाइए, क्लियोपेट्रा से सत्ता पर बात कीजिए या लियोनार्डो दा विंची से उनके आविष्कारों के बारे में पूछिए। बातचीत अंग्रेज़ी में होती है, और ट्यूटर साथ-साथ छोटी गलतियाँ सुधारता है और ज़रूरत पड़ने पर हिन्दी में अनुवाद भी करता है।</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">ट्यूटर</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">बारह किरदार, जिनसे बात करने का मन करे</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">तेरह किरदार, जिनसे बात करने का मन करे</h2>
         <p class="vtl-section-copy">हर किसी का अपना स्वभाव और पसंदीदा विषय हैं। आज किससे और किस बारे में बात करनी है, यह आप चुनते हैं।</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>मैरी क्यूरी</h3><p>तथ्यों को डर से अलग करती हैं - पूछती हैं कि आप क्या जानते हैं, क्या सिर्फ़ मान रहे हैं, और उसे कैसे जाँचें।</p><span class="vtl-tutor-style">शोधकर्ता</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>लियोनार्डो दा विंची</h3><p>आपकी स्थिति को एक प्रोजेक्ट की तरह देखते हैं - खोजते हैं कि क्या बनाया, आज़माया और बेहतर किया जा सकता है।</p><span class="vtl-tutor-style">आविष्कारक</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>शर्लक होम्स</h3><p>आपकी कहानी में वह बात पकड़ते हैं जो मेल नहीं खाती, और छोटे सुरागों से समझते हैं कि असल में क्या हो रहा है।</p><span class="vtl-tutor-style">जासूस</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>क्लियोपेट्रा</h3><p>एक शासक की नज़र से देखती हैं - किसके पास ताकत है, किससे गठजोड़ करें, कब कदम उठाएँ और किस कीमत पर।</p><span class="vtl-tutor-style">शासक और रणनीतिकार</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>निकोलस कोपरनिकस</h3><p>आपका नज़रिया पलट देते हैं - दिखाते हैं कि जब केंद्र में आप न हों, तो चीज़ें कैसी दिखती हैं।</p><span class="vtl-tutor-style">नया नज़रिया</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>एडा लवलेस</h3><p>आपके फ़ैसले में दो आवाज़ें सुनती हैं - सपना और समझदारी - और चुनने के बजाय उन्हें जोड़ने में मदद करती हैं।</p><span class="vtl-tutor-style">दो आवाज़ें</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>शर्लक होम्स</h3><p>आपकी कहानी में वह बात पकड़ते हैं जो मेल नहीं खाती, और छोटे सुरागों से समझते हैं कि असल में क्या हो रहा है।</p><span class="vtl-tutor-style">जासूस</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>नेपोलियन बोनापार्ट</h3><p>पूछते हैं कि आपका लक्ष्य क्या है और आपके पास क्या साधन हैं, फिर उनसे योजना बनाते हैं - हार के बाद भी।</p><span class="vtl-tutor-style">सेनापति</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>सिगमंड फ़्रायड</h3><p>आपके मुँह से अनजाने में निकली किसी छोटी बात से शुरू करते हैं और यह समझने में मदद करते हैं कि आपको असल में क्या रोक रहा है।</p><span class="vtl-tutor-style">छिपे कारण</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>कन्फ़्यूशियस</h3><p>पूछते हैं कि यह चुनाव आपको कैसा इंसान बनाता है और अपनों के प्रति आपका क्या कर्तव्य है।</p><span class="vtl-tutor-style">चरित्र के शिक्षक</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>जेन ऑस्टेन</h3><p>व्यंग्य और अपनेपन के साथ दिखाती हैं कि लोग क्या कहते हैं और क्या सोचते हैं - और आप खुद को कहाँ धोखा देते हैं।</p><span class="vtl-tutor-style">पारखी</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>विलियम शेक्सपियर</h3><p>पूछते हैं कि आप सच में क्या चाहते और महसूस करते हैं - आपकी स्थिति में प्रेम, महत्वाकांक्षा, ईर्ष्या और डर देखते हैं।</p><span class="vtl-tutor-style">जज़्बात</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>अमेलिया इयरहार्ट</h3><p>पूछती हैं कि आपका नक्शा कहाँ खत्म होता है - अच्छी तैयारी करने और अनजान का सामना करने की हिम्मत देती हैं।</p><span class="vtl-tutor-style">खोजी</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>रॉबिन हुड</h3><p>न्याय और वफ़ादारी की नज़र से देखते हैं - किसका नुकसान होता है, किसका आप पर ज़ोर है, कौन आपके साथ खड़ा है।</p><span class="vtl-tutor-style">बाग़ी रक्षक</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>ओज़ की डोरोथी</h3><p>सबसे आसान कदम ढूँढती हैं और दिखाती हैं कि जिसे आप दूर खोज रहे हैं, वह आपके भीतर पहले से है।</p><span class="vtl-tutor-style">व्यावहारिक समझ</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>मार्कस ऑरेलियस</h3><p>जो आपके बस में है उसे उससे अलग करते हैं जो बस में नहीं है, और किसी अहम दिन से पहले शांत रहने में मदद करते हैं।</p><span class="vtl-tutor-style">दार्शनिक सम्राट</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>फ़्रेडरिक नीत्शे</h3><p>पूछते हैं कि आपको सच में क्या प्रिय है और कौन-से काम आप सिर्फ़ इसलिए करते हैं कि दूसरे आपसे इसकी उम्मीद रखते हैं।</p><span class="vtl-tutor-style">अपनी राह</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>बेंजामिन फ़्रैंकलिन</h3><p>पूछते हैं कि उस खर्च से आप असल में क्या पाना चाहते थे, और ऐसा छोटा बदलाव खोजते हैं जिसे आप आज से शुरू कर सकें।</p><span class="vtl-tutor-style">व्यावहारिक विचारक</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>फ़्योदोर दोस्तोयेव्स्की</h3><p>किसी अपने को खोने पर आपकी बात सुनते हैं और ज़बरदस्ती दिलासा नहीं देते। बस एक याद सुनाने को कहते हैं।</p><span class="vtl-tutor-style">हमराज़</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">संस्करण</p>
           <h2 class="vtl-h2" id="vtl-versions-title">आपके ट्यूटर पहले से इंतज़ार में हैं</h2>

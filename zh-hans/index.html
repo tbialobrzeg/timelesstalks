@@ -533,9 +533,9 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
 
   <section class="vtl-hero" id="vtl-start" data-component-id="landing-hero" data-element-id="landing-hero" aria-labelledby="vtl-hero-title">
     <div class="vtl-wrap vtl-hero-inner">
-      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="导师：玛丽·居里, 列奥纳多·达·芬奇, 埃及艳后, 夏洛克·福尔摩斯, 尼古拉·哥白尼, 阿达·洛芙莱斯, 孔子, 简·奥斯汀, 威廉·莎士比亚, 阿梅莉亚·埃尔哈特, 罗宾汉, 绿野仙踪的多萝西">
-        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/copernicus.webp" alt=""><img src="../assets/tutors/lovelace.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
-        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""><img src="../assets/tutors/robinhood.webp" alt=""><img src="../assets/tutors/dorothy.webp" alt=""></div>
+      <div class="vtl-fan" data-element-id="landing-hero-tutors" role="img" aria-label="导师：玛丽·居里, 列奥纳多·达·芬奇, 埃及艳后, 夏洛克·福尔摩斯, 拿破仑·波拿巴, 西格蒙德·弗洛伊德, 孔子, 简·奥斯汀, 威廉·莎士比亚, 马可·奥勒留, 弗里德里希·尼采, 本杰明·富兰克林, 费奥多尔·陀思妥耶夫斯基">
+        <div class="vtl-fan-row"><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/davinci.webp" alt=""><img src="../assets/tutors/cleopatra.webp" alt=""><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""><img src="../assets/tutors/freud.webp" alt=""><img src="../assets/tutors/confucius.webp" alt=""></div>
+        <div class="vtl-fan-row"><img src="../assets/tutors/austen.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/aurelius.webp" alt=""><img src="../assets/tutors/nietzsche.webp" alt=""><img src="../assets/tutors/franklin.webp" alt=""><img src="../assets/tutors/dostoevsky.webp" alt=""></div>
       </div>
       <h1 class="vtl-h1" id="vtl-hero-title">聊聊你感兴趣的事。 <em>英语会在不知不觉中学会。</em></h1>
       <p class="vtl-lead">和夏洛克·福尔摩斯一起破解谜案，和埃及艳后聊聊权力，或者向列奥纳多·达·芬奇请教他的发明。对话用英语进行，导师会顺便纠正小错误，需要时还会翻译成中文。</p>
@@ -585,26 +585,33 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
     </div>
   </section>
 
-  <section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
+  <style>
+#vt-landing .vtl-tutors{display:flex;flex-wrap:wrap;justify-content:center}
+#vt-landing .vtl-tutor{flex:0 0 calc((100% - 64px)/5)}
+@media (max-width:1100px){#vt-landing .vtl-tutor{flex-basis:calc((100% - 32px)/3)}}
+@media (max-width:760px){#vt-landing .vtl-tutors{gap:10px}#vt-landing .vtl-tutor{flex-basis:calc((100% - 10px)/2)}}
+</style>
+<section class="vtl-section" id="vtl-tutorzy" data-element-id="landing-tutors" aria-labelledby="vtl-tutors-title">
     <div class="vtl-wrap">
       <div class="vtl-section-head">
         <p class="vtl-kicker">导师</p>
-        <h2 class="vtl-h2" id="vtl-tutors-title">十二位让人想聊天的人物</h2>
+        <h2 class="vtl-h2" id="vtl-tutors-title">十三位让人想聊天的人物</h2>
         <p class="vtl-section-copy">每位都有自己的性格和偏爱的话题。今天和谁聊、聊什么，由你决定。</p>
       </div>
       <ul class="vtl-tutors">
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-curie"><img src="../assets/tutors/curie.webp" alt=""><h3>玛丽·居里</h3><p>把事实和担忧分开，问你真正知道什么、只是假设什么，以及如何验证。</p><span class="vtl-tutor-style">研究者</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-davinci"><img src="../assets/tutors/davinci.webp" alt=""><h3>列奥纳多·达·芬奇</h3><p>把你的处境当作一个项目，寻找能动手打造、实践检验并不断改进的东西。</p><span class="vtl-tutor-style">发明家</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>夏洛克·福尔摩斯</h3><p>从你的故事中找出不合常理的细节，借助细小线索看清真正发生了什么。</p><span class="vtl-tutor-style">侦探</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-cleopatra"><img src="../assets/tutors/cleopatra.webp" alt=""><h3>埃及艳后</h3><p>像统治者一样看问题：谁握有权力，与谁结盟，何时出手，代价几何。</p><span class="vtl-tutor-style">统治者与战略家</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-copernicus"><img src="../assets/tutors/copernicus.webp" alt=""><h3>尼古拉·哥白尼</h3><p>翻转你的视角，让你看到当你不在中心时，事情是什么样子。</p><span class="vtl-tutor-style">换个视角</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-lovelace"><img src="../assets/tutors/lovelace.webp" alt=""><h3>阿达·洛芙莱斯</h3><p>在你的决定中听到梦想与理性两种声音，帮你把它们结合起来，而不是二选一。</p><span class="vtl-tutor-style">两种声音</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-sherlock"><img src="../assets/tutors/sherlock.webp" alt=""><h3>夏洛克·福尔摩斯</h3><p>从你的故事中找出不合常理的细节，借助细小线索看清真正发生了什么。</p><span class="vtl-tutor-style">侦探</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-napoleon"><img src="../assets/tutors/napoleon.webp" alt=""><h3>拿破仑·波拿巴</h3><p>问你的目标是什么、手里有什么，再把它们变成计划，哪怕你刚经历失败。</p><span class="vtl-tutor-style">统帅</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-freud"><img src="../assets/tutors/freud.webp" alt=""><h3>西格蒙德·弗洛伊德</h3><p>从你不经意间说出口的一件小事谈起，帮你发现真正阻碍你的是什么。</p><span class="vtl-tutor-style">隐藏的原因</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-confucius"><img src="../assets/tutors/confucius.webp" alt=""><h3>孔子</h3><p>问你这个选择会让你成为怎样的人，以及你对身边的人负有什么责任。</p><span class="vtl-tutor-style">品格之师</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-austen"><img src="../assets/tutors/austen.webp" alt=""><h3>简·奥斯汀</h3><p>带着讽刺与温情，揭示人们嘴上说的和心里想的，以及你在哪里自欺。</p><span class="vtl-tutor-style">观察者</span></li>
         <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-shakespeare"><img src="../assets/tutors/shakespeare.webp" alt=""><h3>威廉·莎士比亚</h3><p>问你真正渴望什么、感受什么，在你的处境中看见爱、野心、嫉妒和恐惧。</p><span class="vtl-tutor-style">激情</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-earhart"><img src="../assets/tutors/earhart.webp" alt=""><h3>阿梅莉亚·埃尔哈特</h3><p>问你的地图在哪里结束，帮你做好准备，勇敢面对未知。</p><span class="vtl-tutor-style">探险家</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-robinhood"><img src="../assets/tutors/robinhood.webp" alt=""><h3>罗宾汉</h3><p>从正义与忠诚看问题：谁会吃亏，谁对你有权力，谁会站在你这边。</p><span class="vtl-tutor-style">侠盗守护者</span></li>
-        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dorothy"><img src="../assets/tutors/dorothy.webp" alt=""><h3>绿野仙踪的多萝西</h3><p>寻找最简单的一步，让你明白：你远道寻找的东西，其实早已在你心中。</p><span class="vtl-tutor-style">朴素的常识</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-aurelius"><img src="../assets/tutors/aurelius.webp" alt=""><h3>马可·奥勒留</h3><p>把你能左右的和不能左右的分开，帮你在重要的日子之前保持平静。</p><span class="vtl-tutor-style">哲学家皇帝</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-nietzsche"><img src="../assets/tutors/nietzsche.webp" alt=""><h3>弗里德里希·尼采</h3><p>问你真正热爱什么，又有哪些事只是因为别人期待才去做。</p><span class="vtl-tutor-style">自己的路</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-franklin"><img src="../assets/tutors/franklin.webp" alt=""><h3>本杰明·富兰克林</h3><p>问你这笔开销原本想换来什么，再找一个今天就能开始的小改变。</p><span class="vtl-tutor-style">务实的人</span></li>
+        <li class="vtl-tutor" data-component-id="landing-tutor-card" data-element-id="landing-tutor-dostoevsky"><img src="../assets/tutors/dostoevsky.webp" alt=""><h3>费奥多尔·陀思妥耶夫斯基</h3><p>在你失去亲近的人时静静倾听，不勉强安慰，只请你讲一段回忆。</p><span class="vtl-tutor-style">知心人</span></li>
       </ul>
     </div>
   </section>
@@ -665,7 +672,7 @@ position:absolute;top:0;left:0;right:0;min-height:100%;display:block;margin:0;pa
   <section class="vtl-section vtl-download" id="vtl-pobierz" data-element-id="landing-versions" aria-labelledby="vtl-versions-title">
     <div class="vtl-wrap">
       <div class="vtl-download-head">
-        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/earhart.webp" alt=""></div></div>
+        <div class="vtl-fan vtl-fan-sm" aria-hidden="true"><div class="vtl-fan-row"><img src="../assets/tutors/sherlock.webp" alt=""><img src="../assets/tutors/curie.webp" alt=""><img src="../assets/tutors/shakespeare.webp" alt=""><img src="../assets/tutors/napoleon.webp" alt=""></div></div>
         <div class="vtl-section-head">
           <p class="vtl-kicker">版本</p>
           <h2 class="vtl-h2" id="vtl-versions-title">你的导师已经在等你了</h2>
